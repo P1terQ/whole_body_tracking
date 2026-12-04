@@ -26,3 +26,14 @@ python scripts/rsl_rl/train_local.py \
 ```
 
 ONNX policy 是 tracking policy，部署时仍需保持对应的 motion phase/time-step 输入约定。权重建议使用 Git LFS。
+
+## IsaacLab G1 motion mimic 权重
+
+当前保留两段 G1 reference motion 的导出 policy：
+
+```text
+checkpoints/g1/walk_policy.onnx
+checkpoints/g1/jump_policy.onnx
+```
+
+它们对应 `walk1_subject2.npz` 和 `jumps1_subject1.npz`。本仓库不包含 H2 权重，H2 mjlab motion mimic 导出位于 `AMP_mjlab/checkpoints/motion_mimic/h2/`。
