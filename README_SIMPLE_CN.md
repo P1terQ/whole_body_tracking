@@ -1,5 +1,17 @@
 # whole_body_tracking 简版操作 README
 
+## 本次整理版说明
+
+GitHub 仓库：[P1terQ/whole_body_tracking](https://github.com/P1terQ/whole_body_tracking)
+
+本仓库用于 G1 全身 motion tracking。上传整理版保留源码、motion 数据和一个代表性 ONNX policy：
+
+```text
+checkpoints/g1_walk_policy.onnx
+```
+
+首次克隆后执行 `git lfs install` 和 `git lfs pull`。本文继续提供环境、motion 检查、训练和 ONNX 回放步骤。该仓库是 G1 tracking 训练入口，部署到 MuJoCo 或实机时使用 `RoboJuDo` 的对应 pipeline。
+
 这个仓库是 BeyondMimic 的 G1 全身 motion tracking 训练代码。当前开源部分主要是 **tracking policy 训练/评估/导出**，不是 diffusion controller 的训练代码。
 
 推荐先走本地流程：直接用 `motions/*.npz` 训练，不依赖 WandB。
